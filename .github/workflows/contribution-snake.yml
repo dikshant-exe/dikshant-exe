@@ -1,0 +1,37 @@
+name: Refresh contribution graph snake
+
+on:
+  schedule:
+    - cron: "10 0 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/contribution-snake.yml"
+      - "scripts/generate_contribution_snake.py"
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Build contribution calendar with looping snake
+        run: python scripts/generate_contribution_snake.py
+
+      - name: Commit refreshed calendar image
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: refresh contribution snake calendar"
+          file_pattern: snake-loop.svg
