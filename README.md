@@ -129,12 +129,12 @@ Python · Git · GitHub Actions
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=dikshant-exe&show_icons=true&hide_border=true&rank_icon=github)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=dikshant-exe&layout=compact&hide_border=true)
 
-[![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=dikshant-exe&hide_border=true)](https://github.com/dikshant-exe)
+[### 🐍 Contribution graph — with a little Snake
 
-### 🐍 A little nostalgia
+The contribution squares stay visible. A tiny snake loops around the outside — it never eats or covers your activity.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/dikshant-exe/dikshant-exe/main/snake-loop.svg" alt="A glowing snake continuously looping around a retro arcade track" width="100%" />
+  <img src="https://raw.githubusercontent.com/dikshant-exe/dikshant-exe/main/snake-loop.svg" alt="Dikshant's real GitHub contribution calendar with a continuously looping snake around its outer edge" width="100%" />
 </p>
 
 </div>
