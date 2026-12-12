@@ -131,6 +131,14 @@ Python · Git · GitHub Actions
 
 [![Contribution graph](https://github-readme-activity-graph.vercel.app/graph?username=dikshant-exe&hide_border=true)](https://github.com/dikshant-exe)
 
+### 🐍 My contributions, but make it Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dikshant-exe/dikshant-exe/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dikshant-exe/dikshant-exe/output/github-contribution-grid-snake.svg" />
+  <img alt="Animated snake moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/dikshant-exe/dikshant-exe/output/github-contribution-grid-snake.svg" />
+</picture>
+
 </div>
 
 ## 📫 Find me
